@@ -24,8 +24,10 @@ class Animal:
         
     def sleep(self):
         print(f"\nI am sleeping\n")
+  
     
-    
+
+
 class DOG(Animal):
     
     def __init__(self, name: str, age: int, breed: str):
