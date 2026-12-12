@@ -17,5 +17,3 @@ class USER:
             
         return self.age > 18
     
-
-    
