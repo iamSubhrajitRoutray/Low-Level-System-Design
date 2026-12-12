@@ -3,7 +3,7 @@ from User import USER
 from User_Repo import UserRepository
 
 
-user_obj = USER("Chiku", 24, "iamsubhrajit@gmail.com")
+user_obj = USER("Subhrajit", 24, "subhrajit.routray@gmail.com")
 
 user_repo = UserRepository("UserDB", "root", "root")
 
