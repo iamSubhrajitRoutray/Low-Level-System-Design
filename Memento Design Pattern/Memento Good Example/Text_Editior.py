@@ -14,3 +14,5 @@ class TextEditor:
     def save(self) -> TextMemento:
         return TextMemento(self.__text)
         
+    def restore(self, text_mem: TextMemento):
+        self.__text = text_mem.get_save_text()
